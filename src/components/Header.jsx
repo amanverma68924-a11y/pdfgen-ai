@@ -49,7 +49,7 @@ export default function Header({ currentView, onNavigate, theme, onToggleTheme }
         <div className="flex items-center gap-2">
           <div className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 sm:flex dark:border-emerald-900/50 dark:bg-emerald-950/40 dark:text-emerald-300">
             <ShieldCheck className="h-3.5 w-3.5" />
-            100% Local Processing
+            100% secure Processing in Your device
           </div>
 
           <button
@@ -98,7 +98,7 @@ export default function Header({ currentView, onNavigate, theme, onToggleTheme }
             })}
             <div className="mt-2 flex items-center gap-1.5 rounded-lg bg-emerald-50 px-3 py-2 text-xs font-medium text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300">
               <ShieldCheck className="h-4 w-4 shrink-0" />
-              All files are processed privately in your browser.
+              100% secure Processing in Your device
             </div>
           </nav>
         </div>
