@@ -217,10 +217,7 @@ export function getSavedTheme() {
   } catch {
     // ignore
   }
-  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
-    return 'dark';
-  }
-  return 'light';
+  return 'dark';
 }
 
 export function saveTheme(theme) {
