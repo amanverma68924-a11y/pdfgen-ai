@@ -1,0 +1,20 @@
+{
+  "name": "PDFGEN AI",
+  "short_name": "PDFGEN AI",
+  "description": "All Your PDF Tools in One Place. Create, convert, edit and manage PDFs privately in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#E53935",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities", "business"]
+}
